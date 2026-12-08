@@ -1,0 +1,143 @@
+.sticker-area {
+  position: relative;
+  isolation: isolate;
+}
+
+.sticker {
+  --sticker-gap: clamp(12px, 2vw, 22px);
+  --sticker-size: clamp(60px, 10vw, 148px);
+  --sticker-max-width: 180px;
+  --sticker-max-height: 180px;
+  position: absolute;
+  z-index: 1;
+  display: block;
+  width: var(--sticker-size);
+  height: auto;
+  max-width: min(
+    var(--sticker-max-width),
+    calc(100% - var(--sticker-gap) - var(--sticker-gap))
+  );
+  max-height: min(
+    var(--sticker-max-height),
+    calc(100% - var(--sticker-gap) - var(--sticker-gap))
+  );
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.sticker--top-left {
+  inset-block-start: var(--sticker-gap);
+  inset-inline-start: var(--sticker-gap);
+}
+
+.sticker--top-right {
+  inset-block-start: var(--sticker-gap);
+  inset-inline-end: var(--sticker-gap);
+}
+
+.sticker--bottom-left {
+  inset-block-end: var(--sticker-gap);
+  inset-inline-start: var(--sticker-gap);
+}
+
+.sticker--bottom-right {
+  inset-block-end: var(--sticker-gap);
+  inset-inline-end: var(--sticker-gap);
+}
+
+.sticker--custom-position {
+  inset-block-start: var(--sticker-top, auto);
+  inset-inline-end: var(--sticker-right, auto);
+  inset-block-end: var(--sticker-bottom, auto);
+  inset-inline-start: var(--sticker-left, auto);
+}
+
+.sticker--inline {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: calc(100% + 0.08em);
+  width: clamp(32px, 6vw, 56px);
+  max-width: min(56px, 16vw);
+  max-height: min(56px, 16vw);
+  transform: translateY(-50%);
+}
+
+.sticker--centered {
+  position: relative;
+  display: block;
+  width: min(176px, 45vw, 26vh);
+  max-width: min(176px, calc(100vw - 32px));
+  max-height: 26vh;
+  margin: clamp(8px, 2vh, 14px) auto 0;
+}
+
+.sticker--large {
+  width: min(112px, 40vw, 22vh);
+  max-width: min(112px, calc(100vw - 32px));
+  max-height: 22vh;
+}
+
+.signature-sticker {
+  position: absolute;
+  inset-block-start: 50%;
+  width: var(--signature-sticker-size);
+  max-width: min(var(--signature-sticker-size), calc(100vw - 32px));
+  max-height: var(--signature-sticker-size);
+  transform: translateY(-50%);
+}
+
+.signature-sticker--left {
+  inset-inline-start: 0;
+  transform: translateY(-50%) scaleX(-1);
+}
+
+.signature-sticker--right {
+  inset-inline-end: 0;
+}
+
+.sticker--float {
+  animation: sticker-float 5.5s ease-in-out infinite;
+}
+
+@keyframes sticker-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (max-width: 760px) {
+  .sticker {
+    --sticker-size: clamp(56px, 12vw, 120px);
+    --sticker-max-width: 140px;
+    --sticker-max-height: 140px;
+    --sticker-gap: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .sticker {
+    --sticker-size: clamp(48px, 17vw, 88px);
+    --sticker-max-width: 100px;
+    --sticker-max-height: 100px;
+    --sticker-gap: 10px;
+  }
+
+  .sticker--inline {
+    width: clamp(26px, 9vw, 36px);
+    max-width: min(36px, 12vw);
+    max-height: min(36px, 12vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticker--float,
+  .sticker--animated {
+    display: none;
+    animation: none;
+  }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#081a36" />
+    <title>Choose a Cat Sticker Size</title>
+    <link rel="stylesheet" href="css/sticker-sizes.css" />
+    <script type="module" src="js/sticker-sizes.js"></script>
+  </head>
+  <body>
+    <main class="size-picker">
+      <a class="back-link" href="./index.html#universe">← Back to the universe</a>
+      <p class="eyebrow">MOCHI PEACH CAT · SIZE PREVIEW</p>
+      <h1>Choose a sticker size</h1>
+      <p class="intro">
+        Compare the same animated sticker at three sizes. Select one to see its
+        measurement.
+      </p>
+
+      <div class="size-options" role="group" aria-label="Choose a sticker size">
+        <button class="size-option" type="button" data-label="Medium" data-pixels="64" aria-pressed="false">
+          <span class="sample-stage">
+            <img src="assets/stickers/Cat%20Spinning%20Sticker.gif" alt="" aria-hidden="true" style="--sample-size: 64px" />
+          </span>
+          <span class="size-name">Medium</span>
+          <span class="size-measure">64 px wide</span>
+        </button>
+        <button class="size-option" type="button" data-label="Large" data-pixels="112" aria-pressed="false">
+          <span class="sample-stage">
+            <img src="assets/stickers/Cat%20Spinning%20Sticker.gif" alt="" aria-hidden="true" style="--sample-size: 112px" />
+          </span>
+          <span class="size-name">Large</span>
+          <span class="size-measure">112 px wide</span>
+        </button>
+        <button class="size-option" type="button" data-label="XL" data-pixels="176" aria-pressed="false">
+          <span class="sample-stage">
+            <img src="assets/stickers/Cat%20Spinning%20Sticker.gif" alt="" aria-hidden="true" style="--sample-size: 176px" />
+          </span>
+          <span class="size-name">XL</span>
+          <span class="size-measure">176 px wide</span>
+        </button>
+      </div>
+
+      <p class="selection-status" id="selectionStatus" aria-live="polite">
+        Select a size to preview your choice.
+      </p>
+      <p class="motion-note">
+        Sticker previews are hidden when reduced motion is enabled.
+      </p>
+    </main>
+  </body>
+</html>

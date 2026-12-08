@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#081a36" />
+    <meta
+      name="description"
+      content="A little universe made especially for Papaoww."
+    />
+    <title>The Little Universe of Papaoww ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/stickers.css" />
+    <link rel="stylesheet" href="css/fireworks.css" />
+  </head>
+  <body>
+    <div id="giftIntro">
+      <iframe
+        id="giftIntroFrame"
+        src="./birthday-gift/index.html"
+        title="Interactive birthday gift"
+      ></iframe>
+    </div>
+
+    <section id="rocketGate" class="rocket-gate" aria-label="Enter your universe" hidden>
+      <div class="rocket-stars" aria-hidden="true"></div>
+      <div class="rocket-orbit rocket-orbit--one" aria-hidden="true"></div>
+      <div class="rocket-orbit rocket-orbit--two" aria-hidden="true"></div>
+      <div class="rocket-art" id="rocketArt" aria-hidden="true">
+        <span class="rocket-flame"></span><span class="rocket-body">🚀</span><span class="rocket-trail"></span>
+      </div>
+      <p class="eyebrow">YOUR NEXT ADVENTURE AWAITS</p>
+      <h1>Ready to enter<br><em>your universe?</em></h1>
+      <p class="rocket-copy">A little world of stars, wishes and smiles is waiting for you.</p>
+      <button class="pill" id="enterUniverse" type="button">LET'S GO, PAPAOWW <span>✦</span></button>
+      <p class="rocket-hint">3... 2... 1... to the stars ♡</p>
+    </section>
+
+    <div id="birthdayContent" hidden>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="nebula n1"></div>
+    <div class="nebula n2"></div>
+    <div class="shooting-stars" aria-hidden="true">
+      <i class="shooting-star shooting-star--blue"></i>
+      <i class="shooting-star shooting-star--lavender"></i>
+      <i class="shooting-star shooting-star--white"></i>
+      <i class="shooting-star shooting-star--blue"></i>
+    </div>
+    <header class="topbar">
+      <a href="#home">✦ A UNIVERSE FOR <b>PAPAOWW</b></a>
+      <div>
+        <span class="date">08 · 12 · 2026</span
+        ><button id="soundToggle">
+          ♫ <span id="soundLabel">Sound off</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="scene hero" id="home">
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+        <div class="hero-planet"></div>
+        <div class="hero-content">
+          <p class="eyebrow reveal">A LITTLE SOMETHING, MADE JUST FOR YOU</p>
+          <p class="date-line reveal">DECEMBER 8, 2026</p>
+          <h1 class="reveal">
+            Tonight, the universe<br /><em>shines just for you.</em>
+          </h1>
+          <p class="intro reveal">
+            Somewhere among all these stars, there's a little universe with your
+            name on it.
+          </p>
+          <a class="pill reveal" href="#universe"
+            >ENTER YOUR UNIVERSE <span>↗</span></a
+          >
+          <div class="scroll-hint">↓ &nbsp; SCROLL TO EXPLORE</div>
+        </div>
+        <span class="floating f1">made of stardust</span
+        ><span class="floating f2">one of a kind ✧</span>
+      </section>
+      <section class="scene" id="universe">
+        <div class="heading reveal">
+          <p class="eyebrow">A PLACE IN THE COSMOS</p>
+          <h2>
+            Welcome to your<br /><em>    little universe,</em>
+            <span class="heading-name">
+              <span class="script">Papaoww.</span>
+              <img
+                class="sticker sticker--inline sticker--animated"
+                src="assets/stickers/Cat%20Spinning%20Sticker.gif"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+              />
+            </span>
+          </h2>
+          <p>
+            Out of all the stars, stories and endless possibilities, this little
+            corner of the universe belongs to you.
+          </p>
+        </div>
+        <div class="planet-scene reveal">
+          <div class="planet big"></div>
+          <div class="planet small"></div>
+          <div class="planet ring"><i></i></div>
+          <span class="spark s1">✦</span><span class="spark s2">✧</span
+          ><span class="spark s3">✦</span>
+          <p>a whole sky, cheering for you</p>
+        </div>
+      </section>
+      <section class="scene" id="constellation">
+        <div class="heading reveal">
+          <p class="eyebrow">CONNECTED BY LITTLE MOMENTS</p>
+          <h2>Some stars find<br /><em>their way to each other.</em></h2>
+          <p>
+            Not every meaningful connection needs the same beginning. Some bonds
+            become special, one moment at a time.
+          </p>
+        </div>
+        <div class="constellation-wrap reveal">
+          <svg
+            viewBox="0 0 700 300"
+            role="img"
+            aria-label="Two stars connected in a constellation"
+          >
+            <defs>
+              <linearGradient id="line" x1="0" x2="1">
+                <stop stop-color="#9bdcff" />
+                <stop offset="1" stop-color="#edc9ff" />
+              </linearGradient>
+            </defs>
+            <path
+              class="constellation-line"
+              d="M90 190 L205 90 L330 160 L465 65 L600 160 M205 90 L270 260 L465 65"
+            />
+            <g class="stars">
+              <path d="M205 65l7 19 20 7-20 7-7 20-7-20-20-7 20-7z" />
+              <path d="M465 35l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" />
+            </g>
+          </svg>
+          <p>
+            ✦<br />Some people arrive in our lives through an ordinary day<br />and
+            become part of our favourite story.<br />for me that's you, Papaoww👻.✦
+          </p>
+          <img
+            class="sticker sticker--centered sticker--animated"
+            src="assets/stickers/Cat%20care.gif"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+        </div>
+      </section>
+      <!-- Backup: restore this section by removing the surrounding comments.
+      <section class="scene" id="smiles">
+        <div class="heading reveal">
+          <p class="eyebrow">A GALAXY FULL OF SMILES</p>
+          <h2>Every universe needs<br />a little <em>chaos.</em></h2>
+          <p>
+            For the laughs, random conversations, silly moments and all the
+            times you made an ordinary day brighter.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card c1 reveal">
+            <b>☁ PLANET OF LAUGHTER</b>
+            <h3>Keep being your wonderfully unexpected self.</h3>
+            <span>✦</span>
+          </article>
+          <article class="card c2 reveal">
+            <b>♡ PLANET OF CUTENESS</b>
+            <h3>Warning: maximum levels of adorableness.</h3>
+            <span>✧</span>
+          </article>
+          <article class="card c3 reveal">
+            <b>☄ PLANET OF MISCHIEF</b>
+            <h3>May your smiles be endless and your mischief limited.</h3>
+            <span>✦</span>
+          </article>
+        </div>
+        <p class="script note">
+          P.S. The mischief limit is probably not enforceable. 😄
+        </p>
+      </section>
+      -->
+      <section class="scene" id="dreams">
+        <div class="heading reveal">
+          <p class="eyebrow">THE PLANET OF DREAMS</p>
+          <h2>
+            May life be as beautiful<br />as the dreams <em>you carry.</em>
+          </h2>
+          <p>A few wishes for the chapters waiting ahead.</p>
+        </div>
+        <div class="wishes">
+          <div class="wish reveal">
+            <i>01</i>May your dream of wearing the judge's robe one day become a beautiful reality.<b>✦</b>
+          </div>
+          <div class="wish reveal">
+            <i>02</i>May your success become a reason for your family to smile with pride.<b>✧</b>
+          </div>
+          <div class="wish reveal">
+            <i>03</i>May your journey lead you from studying the law to delivering justice.<b
+              >✦</b
+            >
+          </div>
+          <div class="wish reveal">
+            <i>04</i>May you always have a reason to smile, even on ordinary
+            days.<b>♡</b>
+          </div>
+          <div class="wish reveal">
+            <i>05</i>May you never forget how capable and wonderful you are.<b>✦</b>
+          </div>
+          <img
+            class="sticker sticker--centered sticker--large reveal"
+            src="assets/stickers/Cat%20Yes%20Sticker.gif"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+        </div>
+      </section>
+      <section class="scene" id="bond">
+        <div class="bond reveal">
+          <p class="eyebrow">A STAR CALLED SISTER</p>
+          <div class="two-stars">✦ <span></span> ✦</div>
+          <h2>Different beginnings.<br /><em>A bond worth keeping.</em></h2>
+          <p>
+            We may not share the same blood, but I'm grateful that life brought
+            you into my story. Somewhere along the way, you became someone I
+            care about deeply — someone I want to see happy, safe, confident and
+            successful.
+          </p>
+          <p class="script signature">
+            <img
+              class="sticker signature-sticker signature-sticker--left sticker--animated"
+              src="assets/stickers/Cat%20Party%20Sticker.gif"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+            Always cheering for you,<br /><strong>your Anney ♡</strong>
+            <img
+              class="sticker signature-sticker signature-sticker--right sticker--animated"
+              src="assets/stickers/Cat%20Party%20Sticker.gif"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+          </p>
+        </div>
+      </section>
+      <section class="scene" id="letter">
+        <div class="letter reveal">
+          <p class="eyebrow">✧ A LITTLE NOTE FROM YOUR BROTHER ✧</p>
+          <div class="envelope">✉</div>
+          <h2>A few words<br /><em>from my heart.</em></h2>
+          <p>Tap below. This one's just for you.</p>
+          <button class="pill" id="openLetter">OPEN YOUR LETTER ♡</button>
+          <div class="letter-content" id="letterContent">
+            <p>Dear Papaoww,</p>
+            <p>
+              Happy birthday! I hope this new year of your life brings you
+              peace, happiness, confidence and countless reasons to smile.
+            </p>
+            <p>
+              Thank you for being you, and for bringing your own little
+              happiness into this world. Never stop dreaming, never doubt
+              yourself, and never feel that you have to face everything alone.
+            </p>
+            <p>
+              I may not always have the perfect words, or be there for every
+              little moment, but I want you to know one thing — whenever life
+              gets difficult, whenever you feel lost, or whenever you simply
+              need someone, I'll always be there for you. You don't have to
+              carry everything by yourself. I'll always listen, support you,
+              believe in you, and cheer for you, through the happy days and the
+              difficult ones too.
+            </p>
+            <p>
+              I wish to see you achieve all those beautiful dreams, take care
+              of your family, and live a life that makes your heart happy.
+            </p>
+            <p>
+              Take care of yourself, little star. Keep smiling, keep shining,
+              and never forget how special you are. No matter how far apart we
+              are, you'll always have someone rooting for you. 💙
+            </p>
+            <p class="script signature letter-signature">
+              <span class="letter-signature__text">
+                With lots of care,<br />Your brother ♡
+              </span>
+              <img
+                class="sticker letter-signature__sticker sticker--animated"
+                src="assets/stickers/Cat%20Love%20Sticker%282%29.gif"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+              />
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="scene finale" id="finale">
+        <div class="finale-content reveal">
+          <p class="eyebrow">THE WHOLE UNIVERSE CELEBRATES YOU</p>
+          <div class="final-planet"></div>
+          <p class="date-line">A SPECIAL DAY</p>
+          <h2>Happy Birthday,<br /><em>Papaoww!</em></h2>
+          <p>
+            Keep shining. Keep dreaming. And never forget that someone out here
+            is always cheering for you.
+          </p>
+          <button class="pill" id="playVideo">
+            ▶ VIDEO FOR YOU
+          </button>
+          <p class="date-line">08 · 12 · 2026 &nbsp; ✦ &nbsp; MADE WITH CARE</p>
+        </div>
+        <div class="modal" id="videoModal" aria-hidden="true">
+          <section
+            class="video-box"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="videoPhaseTitle"
+          >
+            <div class="video-phase-heading">
+              <p class="eyebrow">A LITTLE SOMETHING, MADE JUST FOR YOU</p>
+              <h2 id="videoPhaseTitle">
+                Whenever I hear these lyrics, I only see you in them.
+              </h2>
+              <p id="videoProgress" aria-live="polite">Video 1 of 6</p>
+            </div>
+            <video
+              id="birthdayVideo"
+              controls
+              playsinline
+              preload="auto"
+              aria-label="Personal video"
+            ></video>
+            <p id="videoStatus" role="status" aria-live="polite"></p>
+            <p id="videoClosing" hidden>💙</p>
+            <button class="pill video-back" id="closeVideo" type="button" hidden>
+              ← BACK
+            </button>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer>
+      MADE OF STARS, LITTLE MOMENTS & LOTS OF CARE &nbsp; ✦ &nbsp; THE LITTLE
+      UNIVERSE OF PAPAOWW
+    </footer>
+    <audio id="backgroundMusic" loop preload="none">
+      <source src="assets/audio/hbd.mp3" type="audio/mpeg" />
+    </audio>
+    <script type="module" src="js/galaxy.js"></script>
+    <script type="module" src="js/main.js"></script>
+    </div>
+    <section
+      id="fireworksExperience"
+      class="fireworks-experience"
+      aria-label="Interactive birthday fireworks"
+      hidden
+    >
+      <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+      <p id="fireworksIntro" class="fireworks-intro" role="status">
+        Tonight, the sky sparkles just for you. 🎆
+      </p>
+      <p id="fireworksInstruction" class="fireworks-instruction" hidden>
+        Tap anywhere on the screen
+      </p>
+      <p class="fireworks-signoff">
+        Made this for you, I hope it brings a smile to your face.
+      </p>
+    </section>
+    <script type="module" src="js/fireworks.js"></script>
+    <script type="module">
+      const intro = document.getElementById("giftIntro");
+      const frame = document.getElementById("giftIntroFrame");
+      const birthdayContent = document.getElementById("birthdayContent");
+
+      const rocketGate = document.getElementById("rocketGate");
+      const enterUniverse = document.getElementById("enterUniverse");
+      const rocketArt = document.getElementById("rocketArt");
+      const music = document.getElementById("backgroundMusic");
+
+      window.addEventListener("message", (event) => {
+        if (event.source !== frame.contentWindow ||
+            event.data?.type !== "birthday-gift-complete") return;
+
+        intro.classList.add("is-leaving");
+        const delay = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 900;
+        window.setTimeout(() => {
+          intro.remove();
+          rocketGate.hidden = false;
+          requestAnimationFrame(() => rocketGate.classList.add("is-visible"));
+        }, delay);
+      });
+
+      enterUniverse.addEventListener("click", () => {
+        if (enterUniverse.disabled) return;
+        enterUniverse.disabled = true;
+        birthdayContent.hidden = false;
+
+        // play() is called directly in the click gesture so browsers allow playback.
+        music.volume = 0.65;
+        music.play().then(() => {
+          const soundLabel = document.getElementById("soundLabel");
+          const soundToggle = document.getElementById("soundToggle");
+          if (soundLabel) soundLabel.textContent = "Sound on";
+          if (soundToggle) soundToggle.setAttribute("aria-pressed", "true");
+          document.dispatchEvent(new Event("background-music-started"));
+        }).catch(() => {
+          const soundLabel = document.getElementById("soundLabel");
+          if (soundLabel) soundLabel.textContent = "Tap for sound";
+        });
+
+        rocketGate.classList.add("is-launching");
+        const delay = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1500;
+        window.setTimeout(() => {
+          rocketGate.remove();
+          window.dispatchEvent(new Event("resize"));
+        }, delay);
+      });
+    </script>
+  </body>
+</html>
