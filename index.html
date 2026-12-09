@@ -11,7 +11,7 @@
     <title>The Little Universe of Papaoww ✦</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Russo+One&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
@@ -366,7 +366,18 @@
       aria-label="Interactive birthday fireworks"
       hidden
     >
-      <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="loading-init">
+          <div class="loading-init__header">Loading</div>
+          <div class="loading-init__status">Assembling Shells</div>
+        </div>
+        <div class="stage-container remove">
+          <div class="canvas-container">
+            <canvas id="trails-canvas" aria-hidden="true"></canvas>
+            <canvas id="main-canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </div>
       <p id="fireworksIntro" class="fireworks-intro" role="status">
         Tonight, the sky sparkles just for you. 🎆
       </p>

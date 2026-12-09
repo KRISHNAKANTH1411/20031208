@@ -2,29 +2,90 @@
   position: fixed;
   inset: 0;
   z-index: 2000;
-  display: grid;
-  place-items: center;
   overflow: hidden;
-  background: #03040b;
-  color: #f8f6ff;
+  background: #000;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: "Russo One", Arial, sans-serif;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
 }
+
 .fireworks-experience[hidden] {
   display: none;
 }
-#fireworksCanvas {
+
+.fireworks-experience *,
+.fireworks-experience *::before,
+.fireworks-experience *::after {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.fireworks-experience .container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.fireworks-experience .loading-init {
+  position: absolute;
+  width: 100%;
+  align-self: center;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.loading-init__header {
+  font-size: 2.2em;
+}
+
+.loading-init__status {
+  margin-top: 1em;
+  font-size: 0.8em;
+  opacity: 0.75;
+}
+
+.fireworks-experience .stage-container {
+  position: relative;
+  overflow: hidden;
+  box-sizing: initial;
+  border: 1px solid #222;
+  margin: -1px;
+}
+
+.fireworks-experience .stage-container.remove {
+  display: none !important;
+}
+
+.fireworks-experience .canvas-container {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  pointer-events: none;
+  overflow: hidden;
+  background: #000;
+  transition: filter 0.3s;
 }
+
+.fireworks-experience .canvas-container canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: lighten;
+  transform: translateZ(0);
+}
+
 .fireworks-intro,
 .fireworks-instruction {
   position: absolute;
-  z-index: 1;
+  z-index: 3;
   top: 50%;
   left: 50%;
   width: min(90vw, 760px);
@@ -33,6 +94,7 @@
   pointer-events: none;
   transform: translate(-50%, -50%);
 }
+
 .fireworks-intro {
   color: #f3edff;
   font:
@@ -42,9 +104,11 @@
   opacity: 1;
   transition: opacity 800ms ease;
 }
+
 .fireworks-intro.is-fading {
   opacity: 0;
 }
+
 .fireworks-instruction {
   color: #d7eaff;
   font:
@@ -55,12 +119,14 @@
   opacity: 0;
   transition: opacity 500ms ease;
 }
+
 .fireworks-instruction.is-visible {
   opacity: 1;
 }
+
 .fireworks-signoff {
-  position: fixed;
-  z-index: 2;
+  position: absolute;
+  z-index: 3;
   right: calc(18px + env(safe-area-inset-right, 0px));
   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
   width: min(330px, calc(100vw - 36px));
@@ -73,6 +139,14 @@
   text-shadow: 0 0 14px #9bdcff66;
   pointer-events: none;
 }
+
+@media (max-width: 840px) {
+  .fireworks-experience .stage-container {
+    border: 0;
+    margin: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .fireworks-intro,
   .fireworks-instruction {
